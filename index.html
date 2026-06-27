@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do list</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="app-title">TO-DO LIST APP</h1>
+       <section class="profile">
+        <h2>Niko Ramadhan</h2>
+        <p>Software Developer</p>
+       </section>
+
+       <section class="time">
+        <h3 id="current-date">Loading</h3>
+       </section>
+
+       <section class="todo-form">
+        <label for="task-input">Tugas</label>
+        <textarea id="task-input" placeholder="Masukkan tugas..."></textarea>
+        <label for="priority">Prioritas</label>
+        <select id="priority">
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+        </select>
+        <button type="button" id="add-btn">
+            Tambah Tugas
+        </button>
+       </section>
+
+       <section class="todo-section">
+        <h2>TO-DO-LIST</h2>
+        <div id="todo-list"></div>
+       </section>
+
+        <section class="done-section">
+            <h2>Done</h2>
+            <div id="done-list"></div>
+        </section>
+
+         <button type="button" id="delete-all">
+            Delete All
+         </button>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
